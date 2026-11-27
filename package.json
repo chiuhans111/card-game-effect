@@ -1,0 +1,22 @@
+{
+  "name": "card-game-effect",
+  "version": "1.0.0",
+  "description": "Mobile-first WebGL/Three.js 3D card-game VFX & procedural spatial Web Audio demo",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "inspect": "node scripts/inspect-vfx.mjs"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.2",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5"
+  }
+}

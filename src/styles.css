@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #07090f;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  user-select: none;
+  touch-action: none;
+}
+
+#webgl-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+#ui-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 10;
+}
+
+.hud-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: max(6px, env(safe-area-inset-top)) 10px 0;
+  font-size: 11px;
+}
+
+.hud-hint {
+  color: rgba(226, 232, 240, 0.7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud-stats {
+  color: rgba(148, 163, 184, 0.45);
+  font-size: 10px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.hud-bar {
+  pointer-events: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px max(6px, env(safe-area-inset-bottom));
+  background: rgba(7, 9, 15, 0.72);
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.hud-bar select,
+.hud-bar button {
+  appearance: none;
+  background: rgba(15, 20, 32, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 3px;
+  color: #e2e8f0;
+  font-family: inherit;
+  font-size: 11px;
+  padding: 5px 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.hud-bar select {
+  flex: 1 1 130px;
+  min-width: 0;
+}
+
+.hud-bar button {
+  flex: 0 0 auto;
+}
+
+.hud-bar button:active {
+  opacity: 0.75;
+}
+
+.hud-bar .btn-cast {
+  border-color: rgba(56, 189, 248, 0.45);
+  color: #7dd3fc;
+}

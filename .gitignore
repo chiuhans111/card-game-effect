@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local VFX inspection captures (generated via `npm run inspect`)
+.vfx-captures/
+
+# Logs & OS files
+*.log
+.DS_Store
+.env
+.env.local
